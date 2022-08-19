@@ -16,7 +16,7 @@ Home ----------------------------------------(home.html.j2)
 |
 |____About-----------------------------------(about.html.j2)
 |    |
-|    |____Infographic------------------------(infographioc.html.j2)
+|    |____Infographic------------------------(infographic.html.j2)
 |
 |____iFEED Methods---------------------------(infopage1.html.j2)
 |    |
