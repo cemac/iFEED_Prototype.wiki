@@ -86,7 +86,7 @@ git push origin my-feature-branch
 
 ### Making a pull request
 
-Now that you have made a change to your copy of the code, this change needs to be brought in to the main repo. This can be done by making a pull request. This is done through the github website, by going to the address `https://github.com/your-github-username/iFEED_Prototype/pull/new/my-feature-branch`. There are excellent instructions on how to do a pull request in a forked repo on the [github docs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
+Now that you have made a change to your copy of the code, this change needs to be brought in to the main repo. This can be done by making a pull request from your local copy of the code to cemac:development (note by default the pull request will go to the master branch). This is done through the github website, by going to the address `https://github.com/your-github-username/iFEED_Prototype/pull/new/my-feature-branch`. There are excellent instructions on how to do a pull request in a forked repo on the [github docs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 
 It is important to try to be descriptive with your pull request, stating what has been changed and why. Especially if there are any structural changes this could help inform the reviewer of any possible issues
 
